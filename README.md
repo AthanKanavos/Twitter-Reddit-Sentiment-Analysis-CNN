@@ -151,12 +151,24 @@ Results may vary depending on preprocessing, data split, software environment, r
 ## Citation
 
 ```bibtex
-@inproceedings{papadimitriou2024twitterreddit,
-  title={A Comparative Study of Sentiment Analysis on Twitter and Reddit Using Deep Learning Techniques},
-  author={Papadimitriou, Orestis and Kanavos, Athanasios and Maragoudakis, Manolis and Gerogiannis, Vassilis C.},
-  booktitle={Proceedings of the 8th International Conference on Algorithms, Computing and Systems},
-  year={2024},
-  publisher={ACM}
+@inproceedings{DBLP:conf/icacs2/PapadimitriouKM24,
+  author       = {Orestis Papadimitriou and
+                  Athanasios Kanavos and
+                  Manolis Maragoudakis and
+                  Vassilis C. Gerogiannis},
+  title        = {A Comparative Study of Sentiment Analysis on Twitter and Reddit Using
+                  Deep Learning Techniques},
+  booktitle    = {Proceedings of the 2024 8th International Conference on Algorithms,
+                  Computing and Systems, {ICACS} 2024, Hong Kong, SAR, China, October
+                  11-13, 2024},
+  pages        = {50--55},
+  publisher    = {{ACM}},
+  year         = {2024},
+  url          = {https://doi.org/10.1145/3708597.3708605},
+  doi          = {10.1145/3708597.3708605},
+  timestamp    = {Thu, 21 May 2026 17:36:28 +0200},
+  biburl       = {https://dblp.org/rec/conf/icacs2/PapadimitriouKM24.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
 
