@@ -150,6 +150,8 @@ Results may vary depending on preprocessing, data split, software environment, r
 
 ## Citation
 
+If you use this implementation in your research, please cite the original paper.
+
 ```bibtex
 @inproceedings{DBLP:conf/icacs2/PapadimitriouKM24,
   author       = {Orestis Papadimitriou and
